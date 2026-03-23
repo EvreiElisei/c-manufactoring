@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /c-manufacturing/wp-admin/
+Allow: /c-manufacturing/wp-admin/admin-ajax.php
+
+User-agent: *
+Disallow: /c-manufacturing/wp-content/uploads/wpo/wpo-plugins-tables-list.json
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: http://localhost/c-manufacturing/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
